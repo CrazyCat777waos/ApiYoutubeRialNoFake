@@ -1,0 +1,6 @@
+@ApiYoutubeRialNoFake_HostAddress = http://localhost:5286
+
+GET {{ApiYoutubeRialNoFake_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
